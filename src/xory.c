@@ -29,7 +29,7 @@ main(int argc, char **argv)
 	/* encrypt */
 	int c;
 	while((c = fgetc(input)) != EOF)
-		fputc(c, output);
+		fputc(c ^ argv[1][0], output);
 	
 	return 0;
 }

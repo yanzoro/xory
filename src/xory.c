@@ -20,7 +20,7 @@ main(int argc, char **argv)
 		return 1;
 	}
 
-	FILE *output = argc < 3 ? stdout : fopen(argc < 4 ? argv[2] : argv[3], "w");
+	FILE *output = argc < 4 ? stdout : fopen(argv[3], "w");
 	if(output == NULL) {
 		fprintf(stderr, "error: output file failed to open\n");
 		return 1;

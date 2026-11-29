@@ -11,3 +11,6 @@ to also install it on your system run `sudo make install` or `doas make install`
 
 ## license
 this project uses the X11 license, a variation of the MIT license
+
+## repositories
+this project is in [github](https://github.com/yanzoro/xory) and [codeberg](https://codeberg.org/yanzoro/xory)

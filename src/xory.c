@@ -1,3 +1,9 @@
+/* 
+ an encrypter using the XOR algorithm of encryption, written in c!
+
+ for license details, check the LICENSE file.
+*/
+
 #include <stdio.h>
 #include <string.h>
 

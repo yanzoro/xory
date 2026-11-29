@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include <string.h>
+
+int
+main(int argc, char **argv)
+{
+	if(argc < 2 || argc > 4) {
+		fprintf(stderr, "usage: %s key [input_file] [output_file]\n", argv[0]);
+		return 1;
+	}
+
+	if(strlen(argv[1]) > 1) {
+		fprintf(stderr, "error: key has to be exactly one character\n");
+		return 1;
+	}
+
+	FILE *input = argc < 3 ? stdin : fopen(argv[2], "r");
+	if(input == NULL) {
+		fprintf(stderr, "error: input file failed to open\n");
+		return 1;
+	}
+
+	FILE *output = argc < 3 ? stdout : fopen(argc < 4 ? argv[2] : argv[3], "w");
+
+	if(output == NULL) {
+		fprintf(stderr, "error: output file failed to open\n");
+		return 1;
+	}
+}

@@ -1,5 +1,5 @@
 # xory
-an encrypter using the XOR algorithm of encryption
+an encrypter using the XOR algorithm of encryption, written in c!
 
 ## requirements
 * a compiler that support C89 or above
